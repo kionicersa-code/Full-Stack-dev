@@ -24,7 +24,7 @@ export default function About() {
   }
 
   return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+    <section id="about" className="py-24 px-4 sm:px-6 lg:px-8 bg-gray-50/80">
       <div className="max-w-6xl mx-auto">
         <motion.h2
           variants={itemVariants}
@@ -44,7 +44,7 @@ export default function About() {
           className="grid md:grid-cols-2 gap-12 items-center"
         >
           <motion.div variants={itemVariants} className="relative">
-            <div className="w-full h-96 bg-gradient-to-br from-blue-100 to-blue-50 rounded-lg overflow-hidden">
+            <div className="w-full h-96 bg-gradient-to-br from-blue-100 via-sky-50 to-indigo-100 rounded-3xl overflow-hidden shadow-[0_20px_60px_-15px_rgba(37,99,235,0.2)]">
               <div className="w-full h-full flex items-center justify-center text-gray-400">
                 {/* Placeholder for profile image */}
                 <span className="text-lg">Profile Image</span>
@@ -57,11 +57,11 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-4 text-gray-900">
                 Kioni Cerss
               </h3>
-              <p className="text-gray-600 leading-relaxed mb-4">
-                I'm a passionate Full-Stack Developer and Data Engineer with expertise in building scalable applications and deriving actionable insights from complex datasets.
+              <p className="text-gray-600 leading-relaxed mb-4 text-lg">
+                I'm a passionate Full-Stack Developer and Software Engineer with expertise in building scalable applications and creating reliable digital experiences.
               </p>
-              <p className="text-gray-600 leading-relaxed">
-                With a strong foundation in modern web technologies and data engineering practices, I create solutions that combine elegant design with robust functionality. I'm committed to continuous learning and staying updated with the latest industry trends.
+              <p className="text-gray-600 leading-relaxed text-lg">
+                With a strong foundation in modern web technologies and software engineering practices, I create solutions that combine elegant design with robust functionality. I'm committed to continuous learning and staying updated with the latest industry trends.
               </p>
             </motion.div>
 

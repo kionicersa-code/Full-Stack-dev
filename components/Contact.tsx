@@ -24,18 +24,18 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+    <section id="contact" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
       <div className="max-w-4xl mx-auto">
         <motion.div
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="text-center"
+          className="text-center rounded-3xl border border-blue-100 bg-gradient-to-br from-blue-50/70 to-white p-8 sm:p-12 shadow-[0_20px_60px_-20px_rgba(37,99,235,0.2)]"
         >
           <motion.h2
             variants={itemVariants}
-            className="text-4xl sm:text-5xl font-bold mb-6 gradient-text"
+            className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 gradient-text leading-tight break-words"
           >
             Let's Work Together
           </motion.h2>
@@ -54,7 +54,7 @@ export default function Contact() {
             <motion.a
               variants={itemVariants}
               href="mailto:kionicersa@gmail.com"
-              className="flex items-center justify-center gap-3 px-8 py-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold"
+              className="flex items-center justify-center gap-3 px-8 py-4 bg-blue-600 text-white rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all duration-300 font-semibold"
             >
               <FiMail size={20} />
               Email Me
@@ -65,7 +65,7 @@ export default function Contact() {
               href="https://github.com/kionicersa-code"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-3 px-8 py-4 border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition-colors font-semibold"
+              className="flex items-center justify-center gap-3 px-8 py-4 border border-blue-200 text-blue-600 rounded-full hover:bg-blue-50 transition-all duration-300 font-semibold"
             >
               <FiGithub size={20} />
               GitHub

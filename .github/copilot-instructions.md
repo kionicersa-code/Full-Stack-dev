@@ -1,6 +1,6 @@
 # Kioni Cerss - Portfolio Project
 
-Portfolio for Kioni Cerss, a Full-Stack Developer & Data Engineer.
+Portfolio for Kioni Cerss, a Full-Stack Developer & Software Engineer.
 
 ## Project Setup Status
 

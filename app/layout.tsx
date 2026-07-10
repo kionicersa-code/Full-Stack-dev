@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Kioni Cerss - Full-Stack Developer & Data Engineer',
-  description: 'Portfolio of Kioni Cerss, a Full-Stack Developer & Data Engineer.',
+  title: 'Kioni Cerss - Full-Stack Developer & Software Engineer',
+  description: 'Portfolio of Kioni Cerss, a Full-Stack Developer & Software Engineer.',
   icons: {
     icon: '/favicon.ico',
   },

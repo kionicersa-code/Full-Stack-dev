@@ -27,7 +27,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="min-h-screen flex items-center justify-center pt-20 px-4 sm:px-6 lg:px-8"
+      className="min-h-screen flex items-center justify-center pt-24 px-4 sm:px-6 lg:px-8 bg-[radial-gradient(circle_at_top_left,_rgba(59,130,246,0.12),_transparent_40%),linear-gradient(135deg,_#f8fbff_0%,_#ffffff_100%)]"
     >
       <motion.div
         variants={containerVariants}
@@ -37,7 +37,7 @@ export default function Hero() {
       >
         <motion.h1
           variants={itemVariants}
-          className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6"
+          className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 tracking-tight"
         >
           <span className="gradient-text">Kioni Cerss</span>
         </motion.h1>
@@ -46,12 +46,12 @@ export default function Hero() {
           variants={itemVariants}
           className="text-2xl sm:text-3xl text-gray-600 mb-6"
         >
-          Full-Stack Developer & Data Engineer
+          Full-Stack Developer & Software Engineer
         </motion.h2>
 
         <motion.p
           variants={itemVariants}
-          className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto"
+          className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed"
         >
           Building innovative digital solutions with modern technologies. Passionate about creating scalable applications and deriving insights from data.
         </motion.p>
@@ -62,13 +62,13 @@ export default function Hero() {
         >
           <a
             href="#projects"
-            className="px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold"
+            className="px-8 py-3 bg-blue-600 text-white rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all duration-300 font-semibold"
           >
             View My Work
           </a>
           <a
             href="#contact"
-            className="px-8 py-3 border-2 border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition-colors font-semibold"
+            className="px-8 py-3 border border-blue-200 text-blue-600 rounded-full hover:bg-blue-50 transition-all duration-300 font-semibold"
           >
             Get In Touch
           </a>
